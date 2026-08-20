@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output (already tracked as compiled assets/ + index.html for this repo;
+# remove this line if you switch to committing only source and building in CI)
+dist/
+
+# Cloud Shell / local environment — never commit these
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.sudo_as_admin_successful
+.gitconfig
+.config/
+.docker/
+.gemini/
+.codeoss/
+.vscode/
+.npm/
+README-cloudshell.txt
+
+# Editor/OS cruft
+.DS_Store
+*.log
